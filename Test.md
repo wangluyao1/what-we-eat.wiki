@@ -32,28 +32,31 @@ a. bob is removed in alice's followers<br>
 b. alice is removed in bob's followings<br>
 <h3>User to Domain Relation Test</h3>
 <h4>Restaurant Manager alice/alice</h4>
-1. Can CRUD his restaurant.<br>
-2. Can CRUD dishes in his restaurant.<br> 
-<br>
+1. Can manage his restaurant.<br>
+2. Can mangage dishes in his restaurant.<br> 
+3. Manage their own personal info.<br>
 <b>Steps</b><br>
--Log in as alice. Click the "My restaurant" on the home page or click "Store" on the profile page. If a manager has not had a restaurant, he will go to the create page; else he will go to his restaurant page. Alice has not had a restaurant, we will create a restaurant.<br>
+-Log in as alice. Click the "My restaurant" on the home page or click "My restaruant" on the profile page. If a manager has not had a restaurant, he will go to the create page; else he will go to his restaurant page. Alice has not had a restaurant, we will create a restaurant.<br>
 -Enter the restaurant name "alice's res" and click "create" and go to the restaurant edit page.<br>
 -Make changes of restaurant info and click "save info" to save info.<br>
--Click the "+" and enter a new plate infomation and click the "+ in circle" to add this new plate<br>
+-Click the "+" and enter a new plate information and click the "+ in circle" to add this new plate<br>
 -Make changes to menu and click "save menu" on the right to save the changes of menu.<br>
 -Click the "×" to delete the plate.<br>  
--On the home page, enter the keyword "alice's res"(alice's restaurant name) and click "Search Local Restaurants". Click alice's res to see restaurant detail. It should show contents after we make changes in the restaurant edit page. 
+-On the home page, enter the keyword "alice's res"(alice's restaurant name) and click "Search Local Restaurants". Click alice's res to see restaurant detail. It should show contents after we make changes in the restaurant edit page. <br>
+-On the profile page, make changes to their personal info and click the "√" on the up right to save changes.
 <h4>General User</h4>
 1.Star restaurants.<br>
-2.CRUD his favorite restaurant list.<br>
-3.Write public posts(review) and private posts for local restaurants, CRUD these reviews.<br>
+2.Manage his favorite restaurant list.<br>
+3.Write public posts(review) and private posts for local restaurants, manage these reviews.<br>
+4.Manage their own personal info.<br>
 <br>
 <b>Steps</b><br>
 1.For api restaurants(search : address is necessary, keyword is optional)<br> 
 -On the home page, enter "boston ma" in the address bar and click "search eatstreet restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar. When star it, this restaurant from api will be put into local database as a restaurant object.<br>
 -Go to "profile" on the right bottom and click "Starred Restaurant List" and see all favorite restaurants including that one starred just now<br> 
 -On the favorite restaurants page. Click restaurant name to see restaurant detail. Click "write review" to add review for this restaurant. <br>
--On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. <br>
+-On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. Click "profile" on the left down then click "reviews" will see these reviews. <br>
+-On the profile page, make changes to their personal info and click the "√" on the up right to save changes.<br>
 <br>
 2.For local restaurants (search : name keyword is necessary)<br>
 -On the home page, enter "alice" in the search bar and click "search local restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar.<br>
@@ -68,9 +71,9 @@ b. alice is removed in bob's followings<br>
 -If this review is public, We can save the changes we make. If the review is private, we can save changes and send it as public to that restaurant.<br>
 -Click delete to delete that review. If this review is public, this review should be removed in the restaurant detail page. <br>
 <h3>Test for Object to Object Relation</h3>
-1.CRUD plates in menu for restaurant<br>
-2.CRUD reviews for restaurant<br>
-3.CRUD star of restaurant<br>
+1.Manage plates in menu for restaurant<br>
+2.Manage reviews for restaurant<br>
+3.Manage star of restaurant<br>
 <br>
 <b>Steps</b><br>
 1.Plates and Restaurant<br>
@@ -83,17 +86,17 @@ b. alice is removed in bob's followings<br>
 <br>
 2.Review and restaurant<br>
 -Log in as bob.<br>
--On the home page, enter "alice" in the search bar and click "search local restaurants" and click a result restaurant.<br>
+-On the home page, enter "boston" in the address bar and enter "alice" in the search bar and click "search restaurants" and click alice's restaurant.<br>
 -click "Write reviews" in the restaurant detail page. Click "send to restauant and this review should be shown on the restauarnt detail page.<br>
 <br> 
-3.Star relation and restaurant<br>
+3.Relation(star) and restaurant<br>
 -Click the empty star on the right to favorite this restaurant. Click black star to unstar.<br>
 <br>
 <h3>Test for API search</h3>
 <b>Search</b><br>
--On the home page, input the address or input both address and keyword, then click "search eatstreet restaurants" and results will be shown.<br>
+-On the home page, input the address or input both address("boston ma" and keyword "al", then click "search restaurants" and both local and eat street restaurant results will be shown.<br>
 <b>Result lists</b><br>
--The result shows restaurants logo, name, address and type. Click the restaurant name, and will enter the restaurant detail page. If this restaurant was starred, the star will not be empty.
+-The result shows restaurants logo, name, address and type. Click the restaurant name, and will enter the restaurant detail page. If this restaurant was starred, the star will not be empty. Click "empty star" to star this restarant and click "full star" to cancel star. If a new eat street restaurant is starred, this restaurant will be saved in the database locally and show the star relation(not empty) in its detail page.
 <h3>User Test</h3>
 1.Profile page (For user himself)<br>
 -Show username(readonly), role(readonly), email, first name and last name.<br>
