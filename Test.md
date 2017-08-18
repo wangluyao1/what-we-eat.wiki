@@ -50,7 +50,7 @@ b. alice is removed in bob's followings<br>
 <br>
 <b>Steps</b><br>
 1.For api restaurants(search : address is necessary, keyword is optional)<br> 
--On the home page, enter "boston ma" in the address bar and click "search eatstreet restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar. <br>
+-On the home page, enter "boston ma" in the address bar and click "search eatstreet restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar. When star it, this restaurant from api will be put into local database as a restaurant object.<br>
 -Go to "profile" on the right bottom and click "Starred Restaurant List" and see all favorite restaurants including that one starred just now<br> 
 -On the favorite restaurants page. Click restaurant name to see restaurant detail. Click "write review" to add review for this restaurant. <br>
 -On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. <br>
@@ -58,16 +58,50 @@ b. alice is removed in bob's followings<br>
 2.For local restaurants (search : name keyword is necessary)<br>
 -On the home page, enter "alice" in the search bar and click "search local restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar.<br>
 -Click write review to write review for this restauant.<br>
--On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. If the review is public, restaurant detail will show the review just now.<br> 
+-On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. If the review is public, restaurant detail will show the review just now.<br>
 <br>
 3.Starlist<br>
--Go to profile page and go to "starred Restaurant List". Click restaurant name to go to that restaurant. Click write review to write review for it. Click the "×" to delete this restaurant.<br>
+-Go to profile page and go to "starred Restaurant List". The starred restaurant should be shown here.Click restaurant name to go to that restaurant. Click write review to write review for it. Click the "×" to delete this restaurant.<br>
+<br>
 4.Reviews<br>
--Go to profile page and click "reviews".Click restaurant to go to that restaurant. Click edit to edit this review.
--If this review is public, We can save the changes we make. If the reviews is private, we can save changes and send it as public to that restaurant.<br>
--Click delete to delete that review. If this review is public, this review should be removed in the restaruant detail page. <br>
+-Go to the profile page and click "reviews".Click restaurant to go to that restaurant. Click edit to edit this review.
+-If this review is public, We can save the changes we make. If the review is private, we can save changes and send it as public to that restaurant.<br>
+-Click delete to delete that review. If this review is public, this review should be removed in the restaurant detail page. <br>
 <h3>Test for Object to Object Relation</h3>
 1.CRUD plates in menu for restaurant<br>
 2.CRUD reviews for restaurant<br>
-3.CRUD relations for restaurant<br>
+3.CRUD star of restaurant<br>
+<br>
+<b>Steps</b><br>
+1.Plates and Restaurant<br>
+-Log in as alice.<br>
+-Click the "My restaurant" on the home page or click "Store" on the profile page.<br>
+-Click the "+" and enter a new plate infomation and click the "+ in circle" to add this new plate<br>
+-Make changes to menu and click "save menu" on the right to save the changes of menu.<br>
+-Click the "×" to delete the plate.<br>  
+-On the home page, enter the keyword "alice's res"(alice's restaurant name) and click "Search Local Restaurants". Click alice's res to see restaurant detail. It should show contents after we make changes in the restaurant edit page.<br>
+<br>
+2.Review and restaurant<br>
+-Log in as bob.<br>
+-On the home page, enter "alice" in the search bar and click "search local restaurants" and click a result restaurant.<br>
+-click "Write reviews" in the restaurant detail page. Click "send to restauant and this review should be shown on the restauarnt detail page.<br>
+<br> 
+3.Star relation and restaurant<br>
+-Click the empty star on the right to favorite this restaurant. Click black star to unstar.<br>
+<br>
+<h3>Test for API search</h3>
+<b>Search</b><br>
+-On the home page, input the address or input both address and keyword, then click "search eatstreet restaurants" and results will be shown.<br>
+<b>Result lists</b><br>
+-The result shows restaurants logo, name, address and type. Click the restaurant name, and will enter the restaurant detail page. If this restaurant was starred, the star will not be empty.
+<h3>User Test</h3>
+1.Profile page (For user himself)<br>
+-Show username(readonly), role(readonly), email, first name and last name.<br>
+-Click "go to detail" will show user detail page.<br> 
+-Click "Starred Restaurant List" will go to his favorite restaruants page.<br>
+<br>
+2.User Detail Page (For whom view user's detail)<br>
+-Show number of reviews, followers and Followings.<br>
+-Click "show" under followers will show follower users list<br>
+-Click "show" under followings will show following users list<br>
  
