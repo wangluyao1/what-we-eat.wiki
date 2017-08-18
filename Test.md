@@ -104,4 +104,12 @@ b. alice is removed in bob's followings<br>
 -Show number of reviews, followers and Followings.<br>
 -Click "show" under followers will show follower users list<br>
 -Click "show" under followings will show following users list<br>
- 
+ <h3>Test for Security</h3>
+1. For anonymous, he can see home page and search result but cannot see details of search results.<br>
+2. For general users, they cannot create or edit restaurant including menus("/restaurant/create"and "/restaurant/edit").<br>
+3. Only admin users can manage objects.
+<h3>Test UI is different For Different users</h3>
+<b>Home Page header buttons, Profile Page and User detail page</b>
+1. Admin has "manage all".<br>
+2. Restaurant managers have "my restaruant"<br>
+3. General Users have "My reviews" and "My favorite restaurants"
