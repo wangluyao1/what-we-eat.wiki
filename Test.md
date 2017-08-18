@@ -60,21 +60,14 @@ b. alice is removed in bob's followings<br>
 -Click write review to write review for this restauant.<br>
 -On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. If the review is public, restaurant detail will show the review just now.<br> 
 <br>
-3.Edit Starlist
--Go to profile page and go to "starred Restaurant List"
-
-
-
-<b>General User</b><br>
-bob/bob<br>
-1. CRUD restaurant lists<br>
-2. CRUD posts about restaurant<br>
-
-<br>
-4. Like other gereral users' posts<br>
-a. bob's likes have this comment<br>
-b. this post's likes have this like<br>
-<br>
-5. Like other gereral users' restaurant list<br>
-a. bob's likes of this restaurant list have this comment<br>
-b. this restaurant list's likes have this like<br>
+3.Starlist<br>
+-Go to profile page and go to "starred Restaurant List". Click restaurant name to go to that restaurant. Click write review to write review for it. Click the "×" to delete this restaurant.<br>
+4.Reviews<br>
+-Go to profile page and click "reviews".Click restaurant to go to that restaurant. Click edit to edit this review.
+-If this review is public, We can save the changes we make. If the reviews is private, we can save changes and send it as public to that restaurant.<br>
+-Click delete to delete that review. If this review is public, this review should be removed in the restaruant detail page. <br>
+<h3>Test for Object to Object Relation</h3>
+1.CRUD plates in menu for restaurant<br>
+2.CRUD reviews for restaurant<br>
+3.CRUD relations for restaurant<br>
+ 
