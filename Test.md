@@ -1,20 +1,12 @@
-<h2>Prototype</h2>
-https://what-we-eat.herokuapp.com/#!/ 
-<h3> User to User Relation</h3>
-<b>Restaurant Manager and General User</b><br>
-1. Followed or unfollowed by users<br>
-2. Follow or unfollow users<br>
+<h2>Test</h2>
+https://what-we-eat.herokuapp.com
 <h3>Test for User to User Relation</h3>
-<b>Restaurant manager</b><br>
-alice/alice<br>
-<br>
+<h4>Role:Restaurant Manager and General User</h4><br>
+1. Followed or unfollowed by users<br>
+2. Follow or unfollow users
+<h4>Restaurant manager:alice/alice</h4>
+<b>Expected result:</b> <br>
 1.Follow bob.<br>
-Steps:<br>
--Log in as alice,search keyword "bob". Click user result "bob" and go to user detail of bob. Click Follow.
--The "follow" button will turn "unfollow" and click followers alice will be in the followers list.
--Click "unfollow", the button will turn "follow" and alice will be removed from the followers list.
--Click "follow". Go to Profile and then click "go to detail" and see "bob" is in the following list.
-Expected result: <br>
 a. bob's followers have alice<br>
 b. alice's followings have bob<br>
 <br>
@@ -22,9 +14,15 @@ b. alice's followings have bob<br>
 a. alice is removed in bob's followers<br>
 b. bob is removed in alice's followings<br>
 <br>
-<b>General User</b><br>
-bob/bob<br>
-<br>
+<b>Steps:</b><br>
+-Log in as alice,enter keyword "bob" in the search bar and click "search users". Click user result "bob" and go to user detail of bob. Click Follow.<br>
+-The "follow" button will turn "unfollow" and click "show" under the "followers". alice will be in the followers list.<br>
+-Click "unfollow", the button will turn "follow" and alice will be removed from the followers list.<br>
+-Click "follow". Go to Profile and then click "go to detail" and see "bob" is in the following list.<br>
+-If this user is restaurant manager, click "Go to his store" to see his restaurant.<br>
+-If this user is general user, click "go to his favorite restaurants" to see his favorite restaurant.<br>
+<h4>General User:bob/bob</h4>
+<b>Expected result:</b> <br>
 1.Follow alice<br>
 a. alice's followers have bob<br>
 b. bob's followings have alice<br>
@@ -32,31 +30,46 @@ b. bob's followings have alice<br>
 2.Unfollow alice<br>
 a. bob is removed in alice's followers<br>
 b. alice is removed in bob's followings<br>
-<br>
-
-<h3>User to Domain Relation</h3>
-<b>Restaurant Manager</b><br>
+<h3>User to Domain Relation Test</h3>
+<h4>Restaurant Manager alice/alice</h4>
 1. Can CRUD his restaurant.<br>
 2. Can CRUD dishes in his restaurant.<br> 
 <br>
-<b>General User</b>
-1. CRUD his favorite restaurant list.<br>
-2. Have public posts(review) and private posts for local restaurants, CRUD these reviews.<br>
-4. Star restaurants.<br>
+<b>Steps</b><br>
+-Log in as alice. Click the "My restaurant" on the home page or click "Store" on the profile page. If a manager has not had a restaurant, he will go to the create page; else he will go to his restaurant page. Alice has not had a restaurant, we will create a restaurant.<br>
+-Enter the restaurant name "alice's res" and click "create" and go to the restaurant edit page.<br>
+-Make changes of restaurant info and click "save info" to save info.<br>
+-Click the "+" and enter a new plate infomation and click the "+ in circle" to add this new plate<br>
+-Make changes to menu and click "save menu" on the right to save the changes of menu.<br>
+-Click the "×" to delete the plate.<br>  
+-On the home page, enter the keyword "alice's res"(alice's restaurant name) and click "Search Local Restaurants". Click alice's res to see restaurant detail. It should show contents after we make changes in the restaurant edit page. 
+<h4>General User</h4>
+1.Star restaurants.<br>
+2.CRUD his favorite restaurant list.<br>
+3.Write public posts(review) and private posts for local restaurants, CRUD these reviews.<br>
 <br>
-<h3>Test for User to Domain Relation</h3>
-<b>Restaurant Manager</b>
-alice/alice<br>
-1. CRUD his restaurants<br>
--Log in as alice. Click the "My restaurant" in the home page or click "go to restaurant" in the profile page. If a manager has not have a restaurant, he will go to the create page; else he will go to his restaurant page. 
--Create a restaurant   
+<b>Steps</b><br>
+1.For api restaurants(search : address is necessary, keyword is optional)<br> 
+-On the home page, enter "boston ma" in the address bar and click "search eatstreet restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar. <br>
+-Go to "profile" on the right bottom and click "Starred Restaurant List" and see all favorite restaurants including that one starred just now<br> 
+-On the favorite restaurants page. Click restaurant name to see restaurant detail. Click "write review" to add review for this restaurant. <br>
+-On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. <br>
+<br>
+2.For local restaurants (search : name keyword is necessary)<br>
+-On the home page, enter "alice" in the search bar and click "search local restaurants" and click a result restaurant.Click the empty star on the right to favorite this restaurant. Click black star to unstar.<br>
+-Click write review to write review for this restauant.<br>
+-On the write review page, enter the content of review and click "save as private" to add to private review and click "send to restaurant" to post this review to that restaurant. If the review is public, restaurant detail will show the review just now.<br> 
+<br>
+3.Edit Starlist
+-Go to profile page and go to "starred Restaurant List"
+
+
+
 <b>General User</b><br>
 bob/bob<br>
 1. CRUD restaurant lists<br>
 2. CRUD posts about restaurant<br>
-3. Comment other gereral users' posts<br>
-a. bob's comments have this comment<br>
-b. this post's have this comment<br>
+
 <br>
 4. Like other gereral users' posts<br>
 a. bob's likes have this comment<br>
