@@ -109,7 +109,7 @@ b. alice is removed in bob's followings<br>
 2. For general users, they cannot create or edit restaurant including menus("/restaurant/create"and "/restaurant/edit").<br>
 3. Only admin users can manage objects.
 <h3>Test UI is different For Different users</h3>
-<b>Home Page header buttons, Profile Page and User detail page</b>
+<b>Home Page header buttons, Profile Page and User detail page</b><br>
 1. Admin has "manage all".<br>
 2. Restaurant managers have "my restaruant"<br>
 3. General Users have "My reviews" and "My favorite restaurants"
