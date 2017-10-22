@@ -23,7 +23,7 @@ The solution to the above problem is creating a platform where people can create
 5. Put favorite restaurants in a list
 6. Post experience about a restaurant
 7. Follow other users and restaurants 
-### Restaurants:
+### Restaurant managers:
 1. Login to the website as a restaurant owner
 2. Logout from the website
 3. CRUD the restaurant under his/her account
@@ -34,7 +34,7 @@ The solution to the above problem is creating a platform where people can create
 ### General User:
 1. Followed or unfollowed by users
 2. Follow or unfollow users
-### Restaurant managers 
+### Restaurant managers:
 1. Followed or unfollowed by users
 2. Follow or unfollow users
 ## Human User: Relations with domain objects
